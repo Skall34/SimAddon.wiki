@@ -35,7 +35,7 @@ Grâce à cette architecture modulaire, SimAddon s’adapte à tous les profils 
 
 ## Compatibilité avec les simulateurs de vol
 
-SimAddon utilise les plugins fsuipc (pour msfs) et xpuipc (pour xplane).
+SimAddon utilise les plugins fsuipc (pour MSFS) et xpuipc (pour XPlane).
 
 ## Installation
 
@@ -51,6 +51,29 @@ SimAddon utilise les plugins fsuipc (pour msfs) et xpuipc (pour xplane).
 
 ## Lancement
 
+1) Lancement manuel
+SimAddon peut simplement être lancé manuellement avant ou après le démarrage du simulateur de vol, en double-cliquant sur son icone.
+
+2) Lancement automatique.
+- Pour MSFS : Trouvez le dossier de Microsoft FLight Simulateur, il doit contenir un fichier "exe.xml".
+    - Faites une copie de sauvegarde de ce fichier avant de l'éditer.
+    - Ouvrez le fichier exe.xml dans un éditeur de texte de type notepad.
+    - Ajoutez la section suivante : 
+    ```xml
+	<Launch.Addon>
+		<Disabled>False</Disabled>
+		<ManualLoad>False</ManualLoad>
+		<Name>Flight Recorder</Name>
+		<Path>C:\Chemin\vers\SimAddon.exe</Path>
+		<CommandLine>-auto</CommandLine>
+		<NewConsole>False</NewConsole>
+	</Launch.Addon>
+    ```
+    N'oubliez pas d'adapter le chemin (`Path`) à l'emplacement réel de votre installation SimAddon.
+    - Note : Le paramètre "-auto" permet l'arret automatique de l'application quand le simulateur est arreté.
+    
+- Pour XPlane
+    - Pour démarrer automatiquement SimAddon pour XPlane, il est conseillé de créer un script batch qui démarre SimAddon, puis XPlane.
 
 
 ## Plugins
