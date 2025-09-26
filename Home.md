@@ -8,3 +8,4 @@ Welcome to the SimAddon wiki!
 - [ATIS](ATIS)
 - [Chartfox](Chartfox)
 - [ATC](ATC)
+- [Comm](Comm)
