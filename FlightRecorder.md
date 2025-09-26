@@ -1,0 +1,120 @@
+# Manuel Utilisateur — SimAddon Flight Recorder
+
+Bienvenue dans le manuel utilisateur du module **Flight Recorder** de SimAddon. Ce guide vous accompagne dans l’utilisation des principales fonctionnalités du plugin d’enregistrement de vol, de la préparation à la sauvegarde de vos vols.
+
+---
+
+## Sommaire
+
+- [Présentation](#présentation)
+- [Installation et lancement](#installation-et-lancement)
+- [Interface principale](#interface-principale)
+- [Démarrer un vol](#démarrer-un-vol)
+- [Enregistrer et soumettre un vol](#enregistrer-et-soumettre-un-vol)
+- [Gestion des avions et missions](#gestion-des-avions-et-missions)
+- [Gestion des incidents et états spéciaux](#gestion-des-incidents-et-états-spéciaux)
+- [FAQ et dépannage](#faq-et-dépannage)
+- [Contact et support](#contact-et-support)
+
+---
+
+## Présentation
+
+Le module **Flight Recorder** permet de suivre, enregistrer et analyser vos vols dans le simulateur. Il gère automatiquement les étapes du vol (démarrage moteur, décollage, atterrissage, arrêt moteur, crash) et collecte les performances pour chaque segment.
+
+---
+
+## Installation et lancement
+
+1. **Installation** :  
+   Placez le dossier `FlightRecPlugin` dans le répertoire des plugins de SimAddon.
+2. **Lancement** :  
+   Démarrez SimAddon. Le plugin s’intègre automatiquement à l’interface principale.
+
+---
+
+## Interface principale
+
+- **Sélection de l’avion** :  
+  Utilisez la liste déroulante pour choisir l’immatriculation de l’avion.
+- **Mission** :  
+  Sélectionnez la mission à effectuer.
+- **Callsign** :  
+  Saisissez votre indicatif (format : `SKY1234`). Cliquez sur `Appliquer` pour sauvegarder.
+- **Informations de vol** :  
+  Les champs de carburant, aéroports, horaires et performances sont mis à jour automatiquement.
+- **Boutons principaux** :
+  - `Sauvegarder le vol` : Enregistre et soumet le vol.
+  - `Réinitialiser le vol` : Remet à zéro les données pour un nouveau vol.
+  - `Flightbook` : Affiche l’historique local des vols.
+
+---
+
+## Démarrer un vol
+
+1. **Préparation** :
+   - Sélectionnez l’avion et la mission.
+   - Vérifiez que le callsign est correct.
+2. **Démarrage moteur** :
+   - Le plugin détecte automatiquement le démarrage moteur et passe en mode enregistrement.
+   - Les informations de départ (carburant, position, heure) sont capturées.
+3. **Décollage** :
+   - Le décollage est détecté automatiquement.
+   - Les performances de décollage sont enregistrées.
+
+---
+
+## Enregistrer et soumettre un vol
+
+1. **Atterrissage** :
+   - L’atterrissage est détecté automatiquement.
+   - Les performances d’atterrissage sont enregistrées.
+2. **Arrêt moteur** :
+   - L’arrêt moteur marque la fin du vol.
+   - Les informations d’arrivée sont capturées.
+3. **Sauvegarde** :
+   - Cliquez sur `Sauvegarder le vol`.
+   - Vérifiez et complétez les informations dans la fenêtre de sauvegarde.
+   - Validez pour enregistrer localement et/ou envoyer les données au serveur.
+
+---
+
+## Gestion des avions et missions
+
+- **Base locale d’avions** :
+  - Double-cliquez sur l’icône avion pour associer/dissocier une immatriculation à un type d’avion.
+- **Missions** :
+  - Les missions disponibles sont chargées automatiquement depuis la base de données.
+
+---
+
+## Gestion des incidents et états spéciaux
+
+- **Pause du simulateur** :
+  - Le temps de pause est détecté et affiché (arrondi à la seconde).
+- **Crash ou sortie de piste** :
+  - Les incidents sont détectés et enregistrés dans les performances du vol.
+- **Ravitaillement** :
+  - Un ravitaillement au sol est détecté automatiquement.
+
+---
+
+## FAQ et dépannage
+
+- **Le bouton de sauvegarde est grisé** :
+  - Vérifiez que le vol est terminé (atterrissage et arrêt moteur détectés).
+- **Erreur sur l’immatriculation** :
+  - Vérifiez l’association entre l’avion du simulateur et l’immatriculation sélectionnée.
+- **Aéroport non détecté** :
+  - Assurez-vous que la base de données des aéroports est à jour.
+
+---
+
+## Contact et support
+
+Pour toute question ou problème, consultez la documentation en ligne ou contactez le support via le dépôt GitHub du projet :  
+[https://github.com/Skall34/SimAddon](https://github.com/Skall34/SimAddon)
+
+---
+
+Bon vol avec SimAddon Flight Recorder !
