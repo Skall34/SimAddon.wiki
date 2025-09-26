@@ -2,7 +2,7 @@ Welcome to the SimAddon wiki!
 
 ## Pages
 
-- [ATC](ATC.md)
+- [ATC](ATC)
 - [ATIS](ATIS.md)
 - [Chartfox](Chartfox.md)
 - [Flight Plan](FlightPlan.md)
