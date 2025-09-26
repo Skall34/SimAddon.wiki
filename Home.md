@@ -76,10 +76,10 @@ SimAddon peut simplement être lancé manuellement avant ou après le démarrage
 
 ## Plugins
 
-- [Flight Recorder](FlightRecorder)
-- [Flight Plan](FlightPlan)
-- [Metar](Metar)
-- [ATIS](ATIS)
-- [Chartfox](Chartfox)
-- [ATC](ATC)
-- [Comm](Comm)
+- [Flight Recorder](1_FlightRecorder)
+- [Flight Plan](2_FlightPlan)
+- [Metar](3_Metar)
+- [ATIS](4_ATIS)
+- [Chartfox](5_Chartfox)
+- [ATC](6_ATC)
+- [Comm](7_Comm)
