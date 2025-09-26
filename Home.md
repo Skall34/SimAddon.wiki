@@ -2,8 +2,6 @@ Welcome to the SimAddon wiki!
 
 ## Introduction
 
-# Introduction générale
-
 Bienvenue dans la documentation utilisateur de **SimAddon** et de ses plugins. SimAddon est une suite modulaire destinée à enrichir votre expérience de simulation de vol sous Windows, en intégrant des outils avancés pour le suivi, la planification, la météo, la communication et la gestion de vos vols. Chaque plugin apporte des fonctionnalités spécifiques, accessibles depuis l’interface principale de SimAddon.
 
 ## Vue d’ensemble des plugins et de leurs fonctionnalités
