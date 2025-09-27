@@ -59,6 +59,7 @@ Le plugin **Flightplan** permet de charger, visualiser et suivre un plan de vol 
 4. La distance totale du vol est calculée et affichée.
 
 ![Exemple d'un plan de vol importé de simbrief](Bushtrip_suivi.png)
+
 Exemple d'import d'un plan de vol généré par simbrief, pour un vol entre Montpellier (LFMT) et Domerat (LFLT)
 
 
