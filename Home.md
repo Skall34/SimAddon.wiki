@@ -1,4 +1,3 @@
-Welcome to the SimAddon wiki!
 
 ## Introduction
 
