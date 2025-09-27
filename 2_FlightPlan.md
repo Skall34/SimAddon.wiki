@@ -35,6 +35,9 @@ Le plugin **Flightplan** permet de charger, visualiser et suivre un plan de vol 
 
 ## Fonctionnalités principales
 
+![Aperçu du plugin Flightplan](FlightPlan.png)
+
+
 - Import de plans de vol aux formats `.fplan`, `.lnmpln`, `.xml` (SimBrief), `.fms`
 - Création de bushtrips personnalisés à partir d’une liste d’aéroports
 - Affichage de la liste des waypoints, distances et routes magnétiques

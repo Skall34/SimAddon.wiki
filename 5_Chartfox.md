@@ -32,6 +32,9 @@ Le plugin **Chartfox** intègre l’accès direct aux cartes aéronautiques Char
 
 ## Fonctionnalités principales
 
+![Aperçu du plugin Chartfox](Chartfox.png)
+
+
 - Recherche d’aéroports par code ICAO
 - Affichage intégré des cartes Chartfox dans une fenêtre dédiée
 - Navigation entre les différentes cartes disponibles pour un aéroport

@@ -32,6 +32,9 @@ Le plugin **Comm** permet de consulter, sélectionner et gérer facilement les f
 
 ## Fonctionnalités principales
 
+![Aperçu du plugin Comm](Comm.png)
+
+
 - Affichage des fréquences radio disponibles pour l’aéroport ou la position courante
 - Sélection et changement rapide de la fréquence active (COM1/COM2)
 - Affichage du nom du service associé à chaque fréquence (ATIS, Delivery, Ground, Tower, Approach, Center, etc.)

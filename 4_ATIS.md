@@ -32,6 +32,8 @@ Le plugin **ATIS** fournit les informations ATIS (Automatic Terminal Information
 
 ## Fonctionnalités principales
 
+![Aperçu du plugin ATIS](ATIS.png)
+
 - Recherche d’un aéroport par code ICAO pour obtenir son ATIS
 - Affichage des informations ATIS textuelles : météo, pistes actives, QNH, vent, température, etc.
 - Lecture vocale de l’ATIS (si disponible)

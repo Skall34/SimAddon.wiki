@@ -35,6 +35,8 @@ Le module **Flight Recorder** permet de suivre, enregistrer et analyser vos vols
 
 ## Interface principale
 
+![Interface principale du Flight Recorder](FlightRecorder.png)
+
 - **Sélection de l’avion** :  
   Utilisez la liste déroulante pour choisir l’immatriculation de l’avion.
 - **Mission** :  

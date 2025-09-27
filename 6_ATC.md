@@ -32,6 +32,9 @@ Le plugin **VatsimRadar** intègre une carte radar interactive affichant le traf
 
 ## Fonctionnalités principales
 
+![Aperçu du radar ATC dans SimAddon](ATC.png)
+
+
 - Affichage en temps réel du trafic VATSIM sur une carte interactive
 - Visualisation des contrôleurs ATC connectés (positions, fréquences, secteurs)
 - Informations détaillées sur les vols (indicatif, altitude, vitesse, plan de vol)

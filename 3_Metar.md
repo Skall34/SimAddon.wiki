@@ -32,6 +32,9 @@ Le plugin **Meteo** fournit des informations météorologiques aéronautiques en
 
 ## Fonctionnalités principales
 
+![Aperçu du plugin Meteo](Metar.png)
+
+
 - Affichage du METAR et TAF pour un aéroport sélectionné ou la position courante
 - Recherche d’un aéroport par code ICAO
 - Affichage des paramètres météo détaillés : QNH, vent, température, visibilité, etc.
