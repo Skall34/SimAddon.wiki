@@ -102,12 +102,17 @@ Le bushtrip creator permet deux choses :
 
 ---
 
+## Astuce
+
+Lorsque vous créez, ou importez un plan de vol, la destination est automatiquement transmise aux autres plugins. Par exemple, le METAR affichera directement la météo à l'arrivée.
+
 ## FAQ et dépannage
 
 - **Le plan de vol ne s’affiche pas ?**  
   Vérifiez le format du fichier et sa validité.
 - **Impossible de créer un bushtrip ?**  
   Assurez-vous d’avoir sélectionné au moins deux aéroports.
+  Parfois, les données indiquées ne permettent pas de trouver une route.
 - **Les distances ou routes semblent incorrectes ?**  
   Vérifiez la base de données des aéroports et la déclinaison magnétique.
 
