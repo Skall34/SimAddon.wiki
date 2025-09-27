@@ -52,6 +52,25 @@ Le module **Flight Recorder** permet de suivre, enregistrer et analyser vos vols
 
 ---
 
+## Premier lancement
+
+[!IMPORTANT] Au premier lancement, entrez votre callsign, et cliquez sur le bouton "Apply" 
+
+## Vérifications
+
+Les 5 LEDS à droite de l'interface permette de valider quelques vérifications. Si la LED est verte, la vérification est OK. Si la LED est rouge, la vérification détecte une erreur. Une LED grise signifie que la vérification n'est pas possible.
+Dans l'ordre ces 5 LEDS vérifient ;
+- Validité du callsign
+- Validité de l'immatriculation de l'avion
+- Validité du fret disponible à l'aéroport de départ
+- Validité de l'avion par rapport à l'immatriculation
+- Validité de la charge utile de l'avion
+
+Note: La validité du couple avion/immatriculation doit être rensignée une première fois par chaque utilisateur.
+- Si la LED est rouge, et que vous êtes sur que l'avion correspond bien à cette immatriculation, double-cliquez sur une des deux LEDS rougs. Le système enregistrera cette association immatricumation/avion, et les LEDS passeront en vert.
+- Si vous avez par erreur fait une mauvaise association, double-cliquez sur une des deux LEDS vertes, et cette association sera supprimée du système. Les LEDS doivent repasser en rouge.
+
+
 ## Démarrer un vol
 
 1. **Préparation** :
