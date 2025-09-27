@@ -24,12 +24,9 @@ Le plugin **VatsimRadar** intègre une carte radar interactive affichant le traf
 ## Installation et accès
 
 1. **Installation** :  
-   Copiez le dossier `VatsimRadarPlugin` dans le répertoire des plugins de SimAddon.
-2. **Dépendances** :  
-   - Le plugin nécessite le composant WebView2 de Microsoft (inclus dans la plupart des installations Windows récentes).
-   - Les fichiers `settings.json` et `WebView2Loader.dll` doivent être présents dans le dossier du plugin.
-3. **Accès** :  
-   Lancez SimAddon. Le plugin est accessible via l’onglet « Radar » ou « ATC » de l’interface principale.
+   Le plugin est automatiquement installé par défaut avec SimAddon.
+2. **Lancement** :  
+   Démarrez SimAddon. Le plugin s’intègre automatiquement à l’interface principale.
 
 ---
 

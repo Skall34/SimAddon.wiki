@@ -24,9 +24,9 @@ Le plugin **Chartfox** intègre l’accès direct aux cartes aéronautiques Char
 ## Installation et accès
 
 1. **Installation** :  
-   Copiez le dossier `ChartfoxPlugin` dans le répertoire des plugins de SimAddon.
-2. **Accès** :  
-   Lancez SimAddon. Le plugin est accessible via l’onglet « Chartfox » de l’interface principale.
+   Le plugin est automatiquement installé par défaut avec SimAddon.
+2. **Lancement** :  
+   Démarrez SimAddon. Le plugin s’intègre automatiquement à l’interface principale.
 
 ---
 

@@ -27,9 +27,9 @@ Le plugin **Flightplan** permet de charger, visualiser et suivre un plan de vol 
 ## Installation et accès
 
 1. **Installation** :  
-   Copiez le dossier `FlightplanPlugin` dans le répertoire des plugins de SimAddon.
-2. **Accès** :  
-   Lancez SimAddon. Le plugin est accessible via l’onglet « Flight plan » de l’interface principale.
+   Le plugin est automatiquement installé par défaut avec SimAddon.
+2. **Lancement** :  
+   Démarrez SimAddon. Le plugin s’intègre automatiquement à l’interface principale.
 
 ---
 

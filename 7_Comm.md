@@ -24,9 +24,9 @@ Le plugin **Comm** permet de consulter, sélectionner et gérer facilement les f
 ## Installation et accès
 
 1. **Installation** :  
-   Copiez le dossier `CommPlugin` dans le répertoire des plugins de SimAddon.
-2. **Accès** :  
-   Lancez SimAddon. Le plugin est accessible via l’onglet « Comm » de l’interface principale.
+   Le plugin est automatiquement installé par défaut avec SimAddon.
+2. **Lancement** :  
+   Démarrez SimAddon. Le plugin s’intègre automatiquement à l’interface principale.
 
 ---
 

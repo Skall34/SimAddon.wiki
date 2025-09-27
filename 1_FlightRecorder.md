@@ -27,7 +27,7 @@ Le module **Flight Recorder** permet de suivre, enregistrer et analyser vos vols
 ## Installation et lancement
 
 1. **Installation** :  
-   Placez le dossier `FlightRecPlugin` dans le répertoire des plugins de SimAddon.
+   Le plugin est automatiquement installé par défaut avec SimAddon.
 2. **Lancement** :  
    Démarrez SimAddon. Le plugin s’intègre automatiquement à l’interface principale.
 
