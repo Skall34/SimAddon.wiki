@@ -54,7 +54,7 @@ Le module **Flight Recorder** permet de suivre, enregistrer et analyser vos vols
 
 ## Premier lancement
 
-[!IMPORTANT] Au premier lancement, entrez votre callsign, et cliquez sur le bouton "Apply" 
+/!\ Au premier lancement, entrez votre callsign, et cliquez sur le bouton "Apply" 
 
 ## Vérifications
 
@@ -74,8 +74,8 @@ Note: La validité du couple avion/immatriculation doit être rensignée une pre
 ## Démarrer un vol
 
 1. **Préparation** :
-   - Sélectionnez l’avion et la mission.
    - Vérifiez que le callsign est correct.
+   - Sélectionnez l'immatriculation de l’avion et la mission.
 2. **Démarrage moteur** :
    - Le plugin détecte automatiquement le démarrage moteur et passe en mode enregistrement.
    - Les informations de départ (carburant, position, heure) sont capturées.
@@ -128,6 +128,11 @@ Note: La validité du couple avion/immatriculation doit être rensignée une pre
   - Vérifiez l’association entre l’avion du simulateur et l’immatriculation sélectionnée.
 - **Aéroport non détecté** :
   - Assurez-vous que la base de données des aéroports est à jour.
+- **J'ai oublié de démarrer SimAddon, puis-je le démarrer maintenant sans perdre mon vol ?**:
+  - Oui, en particulier si vous êtes encore au sol. Même si les moteurs sont déjà démarrés, le FlightRecorder détectera l'avion, la position, et le fait qu'un vol est en cours.
+  - Note: Si vous êtes déja en vol, FlightRecorder associera le début du vol à l'aéroport le plus proche.
+  Dans tous les cas, les informations enregistrées pourront être modifiées manuellement dans la fênetre de sauvegarde/envoi du vol.
+
 
 ---
 

@@ -58,13 +58,29 @@ Le plugin **Flightplan** permet de charger, visualiser et suivre un plan de vol 
 3. Le plan de vol est chargé et affiché dans la liste des waypoints.
 4. La distance totale du vol est calculée et affichée.
 
+![Exemple d'un plan de vol importé de simbrief](Bushtrip_suivi.png)
+Exemple d'import d'un plan de vol généré par simbrief, pour un vol entre Montpellier (LFMT) et Domerat (LFLT)
+
+
 ---
 
 ## Création d’un bushtrip
 
+Le bushtrip creator permet deux choses : 
+- A partir d'un aéroport de départ, vous choisissez une vitesse moyenne pour votre avion, et un temps maximum de vol. Le plugin listera tous les aéroports atteignables.
+- En choisissant l'option "multi-hop", pour pourrez indiquer un départ, une arrivée, et le temps maximum de chaque vol. Le plugin trouvera un plan de vol global avec toutes les étapes à faire. Par exemple, pour aller de Montpellier (LFMT), à Gatwick (EGKK), par des vols d'une heure maximum, avec un avion ayant une vitesse moyenne de 180 noeuds, le système conseille 3 étapes : 
+- LFMT(Montpellier) -> LFLT(Montlueon-Domerat)
+- LFLT(Montlueon-Domerat) -> LFOE (Evreux)
+- LFOE (Evreux) -> EGKK (Gatwick)
+
+![Aperçu du createur de bushtrip](BushtripCreator.png)
 1. Cliquez sur **Créer un bushtrip**.
-2. Sélectionnez les aéroports de départ, d’étape(s) et d’arrivée.
+2. Sélectionnez les paramètres : aéroports de départ et d’arrivée, vitesse, temps maximum de vol.
 3. Validez la création : le plan de vol est généré et prêt à être suivi.
+4. Cliquez sur OK pour accepter le plan de vol choisi.
+5. Dans l'interface principale du plugin, le plan de vol peut être sauvegarder avec les bouton "export"
+
+![Aperçu du plan de vol global](Bushtrip_plan.png)
 
 ---
 
