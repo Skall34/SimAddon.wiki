@@ -27,6 +27,8 @@ Le plugin **Chartfox** intègre l’accès direct aux cartes aéronautiques Char
    Le plugin est automatiquement installé par défaut avec SimAddon.
 2. **Lancement** :  
    Démarrez SimAddon. Le plugin s’intègre automatiquement à l’interface principale.
+3. **Connexion à VATSIM**
+   Chartfox nécessite une connexion via la réseau VATSIM. Entrez vos identifiants VATSIM pour accéder aux cartes Chartfox.
 
 ---
 
@@ -55,14 +57,6 @@ Le plugin **Chartfox** intègre l’accès direct aux cartes aéronautiques Char
 
 - Utilisez la liste ou les onglets pour sélectionner la carte désirée (approche, départ, sol, etc.).
 - La carte sélectionnée s’affiche dans la fenêtre principale du plugin.
-
-### 3. Ouvrir dans un navigateur externe
-
-- Si besoin, cliquez sur le bouton « Ouvrir dans le navigateur » pour afficher la carte sur le site Chartfox.
-
-### 4. Rafraîchissement
-
-- Cliquez sur le bouton « Rafraîchir » pour recharger la liste des cartes et leur contenu.
 
 ---
 

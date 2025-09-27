@@ -50,20 +50,6 @@ Le plugin **ATIS** fournit les informations ATIS (Automatic Terminal Information
 - Cliquez sur le bouton de recherche ou appuyez sur Entrée.
 - Les informations ATIS de l’aéroport s’affichent automatiquement.
 
-### 2. ATIS à la position courante
-
-- Cliquez sur le bouton « ATIS à la position » (si disponible).
-- Le plugin récupère et affiche l’ATIS correspondant à la position actuelle de l’avion.
-
-### 3. Lecture vocale de l’ATIS
-
-- Cliquez sur le bouton « Écouter » pour lancer la lecture vocale de l’ATIS (si cette fonction est activée).
-
-### 4. Rafraîchissement des informations
-
-- Cliquez sur le bouton « Rafraîchir » pour mettre à jour les informations ATIS.
-- Le plugin peut également rafraîchir automatiquement les données à intervalle régulier (selon configuration).
-
 ---
 
 ## FAQ et dépannage

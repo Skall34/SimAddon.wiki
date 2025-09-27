@@ -17,7 +17,7 @@ Ce manuel décrit l’utilisation du plugin **VatsimRadar** pour SimAddon. Ce pl
 
 ## Présentation
 
-Le plugin **VatsimRadar** intègre une carte radar interactive affichant le trafic en ligne et les contrôleurs aériens (ATC) connectés sur le réseau VATSIM. Il utilise une interface moderne basée sur WebView2 pour une expérience fluide et visuelle.
+Le plugin **ATC** intègre une carte VATSIM radar interactive affichant le trafic en ligne et les contrôleurs aériens (ATC) connectés sur le réseau VATSIM.
 
 ---
 
@@ -34,7 +34,6 @@ Le plugin **VatsimRadar** intègre une carte radar interactive affichant le traf
 
 ![Aperçu du radar ATC dans SimAddon](ATC.png)
 
-
 - Affichage en temps réel du trafic VATSIM sur une carte interactive
 - Visualisation des contrôleurs ATC connectés (positions, fréquences, secteurs)
 - Informations détaillées sur les vols (indicatif, altitude, vitesse, plan de vol)
@@ -47,7 +46,7 @@ Le plugin **VatsimRadar** intègre une carte radar interactive affichant le traf
 
 ### 1. Ouverture du radar
 
-- Accédez à l’onglet « Radar » ou « ATC » dans SimAddon.
+- Accédez à l’onglet « ATC » dans SimAddon.
 - La carte radar s’affiche automatiquement avec le trafic et les ATC en ligne.
 
 ### 2. Navigation sur la carte
@@ -63,7 +62,6 @@ Le plugin **VatsimRadar** intègre une carte radar interactive affichant le traf
 ### 4. Rafraîchissement des données
 
 - Les données sont mises à jour automatiquement à intervalle régulier.
-- Vous pouvez forcer un rafraîchissement via le bouton dédié si nécessaire.
 
 ---
 
