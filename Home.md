@@ -97,4 +97,6 @@ Le Menu contextuel est accessible depuis la zone des onglets en haut de la fenê
 ## FAQ & Troubleshooting.
 
 En cas de problème avec l'application, n'hésitez pas à récupérer et à nous envoyer le fichier de traces "SimAddon.log" situé dans le dossier de simaddon, accessible via le menu "Open trace folder". Si vous avez déja redémarré SimAddon, le précédent fichier de log est encore accessible sous le nom "SimAddon.bak".
+![Dossier de travail de simaddon](simaddonFolder.png)
+
 
