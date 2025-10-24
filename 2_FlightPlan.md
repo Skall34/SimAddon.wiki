@@ -39,6 +39,8 @@ Le plugin **Flightplan** permet de charger, visualiser et suivre un plan de vol 
 
 
 - Import de plans de vol aux formats `.fplan`, `.lnmpln`, `.xml` (SimBrief), `.fms`
+- Import direct de plan de vol Simbrief
+- Récupération de briefing de vol Simbrief
 - Création de bushtrips personnalisés à partir d’une liste d’aéroports
 - Affichage de la liste des waypoints, distances et routes magnétiques
 - Suivi automatique de la progression du vol et des waypoints atteints
@@ -47,20 +49,43 @@ Le plugin **Flightplan** permet de charger, visualiser et suivre un plan de vol 
 
 ---
 
+## Configuration
+
+1. Cliquez sur le bouton **...**.
+2. Dans le menu, choisir **Settings**
+![Settings](FlightPlan_settings.png)
+3. Entrer votre nom d'utilisateur Simbrief. Ce nom peut ^etre retrouvé dans simbrief
+![Capture Simbrief ](FlightPlan_simbrief_username.png)
+
+
 ## Import d’un plan de vol
 
-1. Cliquez sur le bouton **Importer un plan de vol**.
-2. Sélectionnez le fichier à importer parmi les formats supportés :
+1. Cliquez sur le bouton **...**.
+2. Dans le menu, choisir **Import**
+3. Sélectionnez le fichier à importer parmi les formats supportés :
    - `.fplan` (SimAddon/Little Navmap)
    - `.lnmpln` (Little Navmap)
    - `.xml` (SimBrief)
    - `.fms` (X-Plane, etc.)
-3. Le plan de vol est chargé et affiché dans la liste des waypoints.
-4. La distance totale du vol est calculée et affichée.
+4. Le plan de vol est chargé et affiché dans la liste des waypoints.
+5. La distance totale du vol est calculée et affichée.
 
 ![Exemple d'un plan de vol importé de simbrief](Bushtrip_suivi.png)
 
 Exemple d'import d'un plan de vol généré par simbrief, pour un vol entre Montpellier (LFMT) et Domerat (LFLT)
+
+## Import direct du dernier plan de vol depuis Simbrief
+
+1. Cliquez sur le bouton **...**
+2. Dans le menu, choisir **SimBrief**, puis **Get last flightplan**
+3. Si vous n'avez pas saisi votre nom d'utilisateur dans les settings, il vous sera demandé de la faire. Voir la partie configuration.
+4. Le pland de vol est téléchargé directement depuis SimBrief.
+
+## Ouverture du briefing de vol SimBrief
+
+1. Cliquez sur le bouton **...**
+2. Dans le menu, choisir **SimBrief**, puis **Get flight briefing**
+3. Le briefing est téléchargé si besoin, et ouvert dans votre aplpication pdf par défaut.
 
 
 ---
@@ -75,11 +100,11 @@ Le bushtrip creator permet deux choses :
 - LFOE (Evreux) -> EGKK (Gatwick)
 
 ![Aperçu du createur de bushtrip](BushtripCreator.png)
-1. Cliquez sur **Créer un bushtrip**.
+1. Depuis le manu **...** Cliquez sur **Create**.
 2. Sélectionnez les paramètres : aéroports de départ et d’arrivée, vitesse, temps maximum de vol.
 3. Validez la création : le plan de vol est généré et prêt à être suivi.
 4. Cliquez sur OK pour accepter le plan de vol choisi.
-5. Dans l'interface principale du plugin, le plan de vol peut être sauvegarder avec les bouton "export"
+5. Dans l'interface principale du plugin, le plan de vol peut être sauvegardé avec depuis le menu "export"
 
 ![Aperçu du plan de vol global](Bushtrip_plan.png)
 
