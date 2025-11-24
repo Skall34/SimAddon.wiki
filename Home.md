@@ -77,11 +77,13 @@ SimAddon peut simplement être lancé manuellement avant ou après le démarrage
 ![Menu contextuel](Menu.png)
 
 Le Menu contextuel est accessible depuis la zone des onglets en haut de la fenêtre. Il donne accès à une série d'options/fonctionnalités :
+- Documentation : Ouvre la page wiki du projet (cette page).
 - Always On Top : SimAddon sera toujours visible, au dessus des autres fenêtres.
 - Auto hide : Dès la détection du démarrage des moteurs, la fenêtre SimAddon sera réduite. Inversement, lors de l'arrêt des moteurs, la fenêtre SimAddon sera restaurée.
 - Screenshot : Prend un copie d'écran de l'écran principal, et met l'image dans le presse papie de windows. 
 - Open web site: Ouvre le site web de la compagnie. (par défaut : https://www.skywings.ovh)
 - Open trace folder: Ouvre le dossier contenant plusieurs fichiers utilisés par SimAddon, dont le fichier des traces. Ce fichier est re-créé à chaque démarrage de simmadon, et permet aux developpeurs d'analyser le comportement de l'application. N'hésitez pas à nous envoyer ce fichier si vous remarquez un comportement anormal de l'application.
+- Network: Permet de choisir le réseau sur lequel vous volez. Deux choix : IVAO ou VATSIM.
 - Affichage/masquage des plugins. Pour chaque plugin, vous pouvez décider si vous désirez afficher ou masquer le plugin. Par exemple, si vous n'utilisez pas les plugin ATIS et Comm, vous pouvez les masquer.
 
 ## Plugins

@@ -18,7 +18,7 @@ Ce manuel décrit l’utilisation du plugin **Comm** pour SimAddon. Ce plugin fa
 ## Présentation
 
 Le plugin **Comm** permet de consulter, sélectionner et gérer facilement les fréquences radio COM1, et le code transpondeur.
-Le but étant de permettre de voler en étant connecté au réseau VATSIM, même si l'avion n'a pas les équipements nécessaires dans le simulateur(radio & transpondeur).
+Le but étant de permettre de voler en étant connecté au réseau et sous contrôle, même si l'avion n'a pas les équipements nécessaires dans le simulateur (radio & transpondeur).
 
 ---
 

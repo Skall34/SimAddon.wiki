@@ -1,6 +1,6 @@
 # Manuel Utilisateur — Plugin ATC (VatsimRadar)
 
-Ce manuel décrit l’utilisation du plugin **VatsimRadar** pour SimAddon. Ce plugin permet de visualiser en temps réel le trafic aérien et la couverture ATC du réseau VATSIM directement dans votre simulateur.
+Ce manuel décrit l’utilisation du plugin **ATC** pour SimAddon. Ce plugin permet de visualiser en temps réel le trafic aérien et la couverture ATC du réseau sélectionné (VATSIM ou IVAO) directement dans votre simulateur.
 
 ---
 
@@ -17,7 +17,7 @@ Ce manuel décrit l’utilisation du plugin **VatsimRadar** pour SimAddon. Ce pl
 
 ## Présentation
 
-Le plugin **ATC** intègre une carte VATSIM radar interactive affichant le trafic en ligne et les contrôleurs aériens (ATC) connectés sur le réseau VATSIM.
+Le plugin **ATC** intègre une carte radar interactive affichant le trafic en ligne et les contrôleurs aériens (ATC) connectés sur le réseau choisi.
 
 ---
 
@@ -83,4 +83,4 @@ Pour toute question ou suggestion, consultez le dépôt GitHub du projet :
 
 ---
 
-Bon vol connecté avec le plugin VatsimRadar !
+Bon vol connecté avec le plugin ATC !

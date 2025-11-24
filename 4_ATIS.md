@@ -18,6 +18,7 @@ Ce manuel décrit l’utilisation du plugin **ATIS** pour SimAddon. Ce plugin pe
 ## Présentation
 
 Le plugin **ATIS** fournit les informations ATIS (Automatic Terminal Information Service) pour les aéroports sélectionnés ou la position courante de l’avion dans le simulateur. Il permet d’obtenir rapidement les conditions météo, pistes en service, QNH, vent, température, et autres informations essentielles à la préparation du vol.
+Les informations dépendent du réseau séléectionné dans le menu contextuel de l'application (IVAO ou VATSIM).
 
 ---
 
@@ -46,7 +47,7 @@ Le plugin **ATIS** fournit les informations ATIS (Automatic Terminal Information
 
 ### 1. Recherche d’un ATIS
 
-- Entrez le code ICAO de l’aéroport dans le champ prévu à cet effet.
+- Choissiez le code ICAO de l’aéroport dans le champ prévu à cet effet.
 - Cliquez sur le bouton de recherche ou appuyez sur Entrée.
 - Les informations ATIS de l’aéroport s’affichent automatiquement.
 
@@ -70,4 +71,4 @@ Pour toute question ou suggestion, consultez le dépôt GitHub du projet :
 
 ---
 
-Bonne préparation de vol avec le plugin ATIS !
+Bon vol avec le plugin ATIS !

@@ -54,8 +54,9 @@ Le plugin **Flightplan** permet de charger, visualiser et suivre un plan de vol 
 1. Cliquez sur le bouton **...**.
 2. Dans le menu, choisir **Settings**
 ![Settings](FlightPlan_settings.png)
-3. Entrer votre nom d'utilisateur Simbrief. Ce nom peut ^etre retrouvé dans simbrief
+3. Entrer votre nom d'utilisateur Simbrief. Ce nom peut être retrouvé dans simbrief
 ![Capture Simbrief ](FlightPlan_simbrief_username.png)
+4. Selectionner le dossier dans lequel seront stockés les briefings de plans de vol.
 
 
 ## Import d’un plan de vol
@@ -76,10 +77,10 @@ Exemple d'import d'un plan de vol généré par simbrief, pour un vol entre Mont
 
 ## Import direct du dernier plan de vol depuis Simbrief
 
-1. Cliquez sur le bouton **...**
+1. Faire un click-droit sur le plugin de flightplan.
 2. Dans le menu, choisir **SimBrief**, puis **Get last flightplan**
 3. Si vous n'avez pas saisi votre nom d'utilisateur dans les settings, il vous sera demandé de la faire. Voir la partie configuration.
-4. Le pland de vol est téléchargé directement depuis SimBrief.
+4. Le plan de vol est téléchargé directement depuis SimBrief.
 
 ## Ouverture du briefing de vol SimBrief
 
@@ -129,7 +130,7 @@ Le bushtrip creator permet deux choses :
 
 ## Astuce
 
-Lorsque vous créez, ou importez un plan de vol, la destination est automatiquement transmise aux autres plugins. Par exemple, le METAR affichera directement la météo à l'arrivée.
+Lorsque vous créez, ou importez un plan de vol, la destination est automatiquement transmise aux autres plugins. Par exemple, le METAR affichera directement la météo au départ.
 
 ## FAQ et dépannage
 

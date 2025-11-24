@@ -18,6 +18,7 @@ Ce manuel décrit l’utilisation du plugin **Meteo** pour SimAddon. Ce plugin p
 ## Présentation
 
 Le plugin **Meteo** fournit des informations météorologiques aéronautiques en temps réel pour les aéroports et la position de l’avion dans le simulateur. Il permet d’afficher les METAR, TAF, QNH, vent, température, visibilité, et d’autres paramètres essentiels pour la préparation et le suivi du vol.
+Les informations seront issues du réseau séléctionné dans le menu contextuel (IVAO ou VATSIM).
 
 ---
 
