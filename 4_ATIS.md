@@ -36,7 +36,7 @@ Les informations dépendent du réseau séléectionné dans le menu contextuel d
 ![Aperçu du plugin ATIS](ATIS.png)
 
 - Recherche d’un aéroport par code ICAO pour obtenir son ATIS
-- Affichage des informations ATIS textuelles : météo, pistes actives, QNH, vent, température, etc.
+- Affichage des informations ATIS textuelles : météo, pistes actives, QNH, vent, température, etc.
 - Lecture vocale de l’ATIS (si disponible)
 - Rafraîchissement manuel ou automatique des informations
 - Intégration avec la position courante de l’avion
@@ -55,20 +55,20 @@ Les informations dépendent du réseau séléectionné dans le menu contextuel d
 
 ## FAQ et dépannage
 
-- **Aucune information ATIS affichée ?**  
+- **Aucune information ATIS affichée ?**  
   Vérifiez le code ICAO saisi et votre connexion Internet.
-- **La lecture vocale ne fonctionne pas ?**  
+- **La lecture vocale ne fonctionne pas ?**  
   Vérifiez que votre système audio fonctionne et que la synthèse vocale est activée.
-- **L’aéroport n’a pas d’ATIS disponible ?**  
+- **L’aéroport n’a pas d’ATIS disponible ?**  
   Certains aéroports ne disposent pas d’ATIS ou ne sont pas couverts par la base de données.
 
 ---
 
 ## Contact
 
-Pour toute question ou suggestion, consultez le dépôt GitHub du projet :  
+Pour toute question ou suggestion, consultez le dépôt GitHub du projet :  
 [https://github.com/Skall34/SimAddon](https://github.com/Skall34/SimAddon)
 
 ---
 
-Bon vol avec le plugin ATIS !
+Bon vol avec le plugin ATIS !

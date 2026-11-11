@@ -32,16 +32,18 @@ Grâce à cette architecture modulaire, SimAddon s’adapte à tous les profils 
 
 ## Compatibilité avec les simulateurs de vol
 
-SimAddon utilise les plugins fsuipc (pour MSFS) et xpuipc (pour XPlane).
+SimAddon utilise les plugins FSUIPC (pour MSFS2020, MSFS2024 et Prepar3D) et XUIPC (pour X-Plane).
 
 ## Installation
 
 1) Installation automatique:
+
 - Décompactez l'archive simaddon_setup_X.Y.Z.zip
 - Lancez le programme d'installation simaddon_setup_X.Y.Z.exe
 - L'installation de simaddon commence, suivez les instructions.
 
 2) Installation manuelle:
+
 - Copiez l'archive SimAddon_zip_X.Y.Z.zip dans le dossier destiné à héberger l'application.
 - Décompactez l'archive.
 - L'executable à lancer est "SimAddon.exe".
@@ -86,6 +88,11 @@ Le Menu contextuel est accessible depuis la zone des onglets en haut de la fenê
 - Network: Permet de choisir le réseau sur lequel vous volez. Deux choix : IVAO ou VATSIM.
 - Affichage/masquage des plugins. Pour chaque plugin, vous pouvez décider si vous désirez afficher ou masquer le plugin. Par exemple, si vous n'utilisez pas les plugin ATIS et Comm, vous pouvez les masquer.
 
+## Nouveautés récentes (ACARS 6.1.x)
+
+- **Vol de contrôle post-maintenance** : un avion sortant de maintenance est marqué « CPM à faire » et ne peut voler qu’avec la mission de contrôle. Dans la fenêtre de sauvegarde du vol, les cases « limite de décrochage effectuée (stall) » (obligatoire) et « arrêt moteur effectué » (obligatoire si bimoteur) sont proposées — elles sont grisées (et décochées) si la mission choisie n’est pas une mission de contrôle. Une fois le vol validé, l’avion est remis en service automatiquement et une prime est versée au pilote. Voir [Flight Recorder](1_FlightRecorder#vol-de-contrôle-post-maintenance).
+- **Filtrage mission ↔ avion** : quand vous changez de mission, la liste des immatriculations est rechargée et ne propose que les avions habilités ; à l’inverse, seules les missions compatibles avec l’avion choisi sont proposées. Les sélections sont conservées lors des changements (mission ↔ immatriculation).
+
 ## Plugins
 
 - [Flight Recorder](1_FlightRecorder)
@@ -100,5 +107,3 @@ Le Menu contextuel est accessible depuis la zone des onglets en haut de la fenê
 
 En cas de problème avec l'application, n'hésitez pas à récupérer et à nous envoyer le fichier de traces "SimAddon.log" situé dans le dossier de simaddon, accessible via le menu "Open trace folder". Si vous avez déja redémarré SimAddon, le précédent fichier de log est encore accessible sous le nom "SimAddon.bak".
 ![Dossier de travail de simaddon](simaddonFolder.png)
-
-

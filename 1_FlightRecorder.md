@@ -12,6 +12,7 @@ Bienvenue dans le manuel utilisateur du module **Flight Recorder** de SimAddon. 
 - [Démarrer un vol](#démarrer-un-vol)
 - [Enregistrer et soumettre un vol](#enregistrer-et-soumettre-un-vol)
 - [Gestion des avions et missions](#gestion-des-avions-et-missions)
+- [Vol de contrôle post-maintenance](#vol-de-contrôle-post-maintenance)
 - [Gestion des incidents et états spéciaux](#gestion-des-incidents-et-états-spéciaux)
 - [FAQ et dépannage](#faq-et-dépannage)
 - [Contact et support](#contact-et-support)
@@ -106,6 +107,20 @@ Note: La validité du couple avion/immatriculation doit être rensignée une pre
   - Double-cliquez sur l’icône avion pour associer/dissocier une immatriculation à un type d’avion.
 - **Missions** :
   - Les missions disponibles sont chargées automatiquement depuis la base de données.
+  - **Filtrage mission ↔ avion** : quand vous changez de mission, la liste des immatriculations est rechargée et ne propose que les avions habilités pour cette mission ; à l’inverse, quand vous choisissez un avion, seules les missions compatibles avec son type d’appareil sont proposées. La sélection de l’immatriculation est conservée lors d’un changement de mission, et celle de la mission lors d’un changement d’avion. Un vol avec une mission incompatible est rejeté par le serveur.
+
+---
+
+## Vol de contrôle post-maintenance
+
+Un appareil qui sort de maintenance porte le badge « CPM à faire » (pastille orange sur la page Flotte du site web) : il ne peut voler qu’avec la mission de contrôle.
+
+Dans la fenêtre de sauvegarde du vol (`Sauvegarder le vol`) :
+- cochez « limite de décrochage effectuée (stall) » : **obligatoire** pour valider le vol de contrôle ;
+- cochez « arrêt moteur effectué » : obligatoire uniquement si l’appareil est **bimoteur** ;
+- ces deux cases sont grisées (et décochées) dès que la mission choisie n’est pas une mission de contrôle.
+
+Une fois le vol de contrôle accepté par le serveur, l’appareil est remis en service automatiquement et une prime est versée au pilote (réglable par l’administrateur dans les variables du site).
 
 ---
 
@@ -131,7 +146,7 @@ Note: La validité du couple avion/immatriculation doit être rensignée une pre
 - **J'ai oublié de démarrer SimAddon, puis-je le démarrer maintenant sans perdre mon vol ?**:
   - Oui, en particulier si vous êtes encore au sol. Même si les moteurs sont déjà démarrés, le FlightRecorder détectera l'avion, la position, et le fait qu'un vol est en cours.
   - Note: Si vous êtes déja en vol, FlightRecorder associera le début du vol à l'aéroport le plus proche.
-  Dans tous les cas, les informations enregistrées pourront être modifiées manuellement dans la fênetre de sauvegarde/envoi du vol.
+  - Dans tous les cas, les informations enregistrées pourront être modifiées manuellement dans la fênetre de sauvegarde/envoi du vol.
 
 
 ---
@@ -143,4 +158,4 @@ Pour toute question ou problème, consultez la documentation en ligne ou contact
 
 ---
 
-Bon vol avec SimAddon Flight Recorder !
+Bon vol avec SimAddon Flight Recorder !
